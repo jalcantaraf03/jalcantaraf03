@@ -64,6 +64,22 @@ Portal de documentos de incorporación. Un agente con la API de Claude revisa ca
 <a href="https://github.com/jalcantaraf03/nexo"><img src="https://raw.githubusercontent.com/jalcantaraf03/nexo/main/docs/img/panel-control.png" alt="Nexo"></a>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+**[MF Tour](https://github.com/jalcantaraf03/mf-tour-web)** · sitio para una empresa de traslados
+
+Sitio de traslados privados y tours desde Santiago, construido a partir de un prototipo aprobado. El cotizador guarda la cotización en la API y abre WhatsApp con el mensaje listo. Incluye un panel de administración mobile-first para el dueño.
+
+Monorepo con tipos y validaciones compartidos entre web y API · 23 pruebas
+
+`Next.js 15` `Fastify` `Prisma` `PostgreSQL` `TypeScript` `Zod`
+
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/jalcantaraf03/mf-tour-web"><img src="https://raw.githubusercontent.com/jalcantaraf03/mf-tour-web/main/docs/hero.png" alt="MF Tour"></a>
+</td>
+</tr>
 </table>
 
 ### Con qué trabajo
@@ -83,6 +99,8 @@ Portal de documentos de incorporación. Un agente con la API de Claude revisa ca
 
 **Datos y entrega**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-000000?logo=fastify&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
